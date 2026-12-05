@@ -1,0 +1,90 @@
+{
+  "protocolVersion": 2,
+  "sequence": 20261205062041,
+  "generatedAt": "2026-12-05T06:20:41.595Z",
+  "expiresAt": "2027-03-05T06:20:41.595Z",
+  "signerKeyId": "glean-registry-root-2026-v2",
+  "rootRotations": [],
+  "publishers": [
+    {
+      "publisher": "gleanlab",
+      "keyId": "gleanlab-2026",
+      "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAB2lQyu2egUoGA/IACUFy9/kvzLyy+fsOyK/4/6fQWk0=\n-----END PUBLIC KEY-----\n",
+      "state": "active",
+      "validFrom": "2026-12-05T06:20:41.595Z",
+      "validUntil": "2031-12-04T06:20:41.595Z"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "gleanlab.task-digest",
+      "publisher": "gleanlab",
+      "name": "Task Digest 每日任务简报",
+      "description": "Personal daily task summary plugin. Scheduled webhook delivery is configured in Automation Center.",
+      "trustLevel": "official",
+      "repository": "https://github.com/pipcloudlab/glean",
+      "license": "AGPL-3.0",
+      "categories": [
+        "productivity"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 2,
+          "runtime": "sandbox-js",
+          "artifactUrl": "https://pipcloudlab.github.io/glean-plugin-registry/v2/packages/gleanlab.task-digest-1.0.0.glean-plugin",
+          "sha256": "455158c78209b44ac33f11eaf70bc1b0d3ce7f6d44a1abefd6f17bd7a2216057",
+          "publisherKeyId": "gleanlab-2026",
+          "signature": "TkMtcXrl65xPhFXfyNwWgd8ybblR/S+SyESCOfmk+Ao36T8tmW9IB3yoZu9O53/kAapnPxsyZD7hOL7LPMBsBA==",
+          "glean": ">=1.5.1 <2.0.0",
+          "permissions": [
+            "tasks:read"
+          ],
+          "runtimePlatform": [
+            "server",
+            "desktop-full"
+          ],
+          "channel": "stable",
+          "publishedAt": "2026-12-05T06:20:41.595Z"
+        }
+      ]
+    },
+    {
+      "id": "gleanlab.wechat-capture",
+      "publisher": "gleanlab",
+      "name": "微信文章采集",
+      "description": "复制微信文章链接，返回 Glean 后确认采集；也可直接粘贴链接保存到微信收件箱。无需公众号密钥。",
+      "trustLevel": "official",
+      "repository": "https://github.com/pipcloudlab/glean",
+      "license": "AGPL-3.0",
+      "categories": [
+        "capture"
+      ],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "apiVersion": 2,
+          "runtime": "sandbox-js",
+          "artifactUrl": "https://pipcloudlab.github.io/glean-plugin-registry/v2/packages/gleanlab.wechat-capture-1.2.0.glean-plugin",
+          "sha256": "6b13c0a55ac859f2d9c30f24ef6f4b605f81381967dbe966d986d03ce3ee58e2",
+          "publisherKeyId": "gleanlab-2026",
+          "signature": "XDXDdl9VoJoVdN5HkQYixaObtPlieKDXTB1IuhBizKP20lnAb8JQXkgqeJkMzlpc7yx57OlwWSO2il9yXGK8DQ==",
+          "glean": ">=1.5.0 <2.0.0",
+          "permissions": [
+            "capture:write",
+            "plugin-storage:read",
+            "plugin-storage:write"
+          ],
+          "runtimePlatform": [
+            "server",
+            "desktop-full"
+          ],
+          "channel": "stable",
+          "publishedAt": "2026-12-05T06:20:41.595Z"
+        }
+      ]
+    }
+  ],
+  "advisories": [],
+  "signature": "ij8xcgxK4ut22nyOtpIpqAgEVgTUVG6lMExkEqXrjLW6R9jRl5AH2sY1iCAyRkFQhYPax0CnZCp679eCWRy/Cg=="
+}
