@@ -1,0 +1,8 @@
+{
+  "sourceId": "glean-lab-v2",
+  "sourceName": "Glean Lab Registry",
+  "indexUrl": "https://pipcloudlab.github.io/glean-plugin-registry/v2/index.json",
+  "registryKeyId": "glean-registry-root-2026-v2",
+  "registryPublicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAIth0WPNNoNcJsf/OdTDnFk1AhW11lidEf1k5fbixli0=\n-----END PUBLIC KEY-----\n",
+  "publisherKeyId": "gleanlab-2026"
+}
